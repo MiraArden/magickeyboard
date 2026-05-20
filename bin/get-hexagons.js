@@ -4,6 +4,12 @@ const fs = require('fs')
 const URL = 'http://hexb.in/assets/data.json'
 const FILE_PATH = './client/hexagons.json'
 
+// Skip fetch if file already exists
+if (fs.existsSync(FILE_PATH)) {
+  console.log('hexagons.json already exists, skipping fetch.')
+  process.exit(0)
+}
+
 get.concat({
   url: URL,
   json: true
