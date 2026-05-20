@@ -1,5 +1,7 @@
 # Magic Keyboard ✦ 苜朝改版
 
+**在线体验：[magickeyboard-olive.vercel.app](https://magickeyboard-olive.vercel.app)**
+
 > 基于 [feross/magickeyboard.io](https://github.com/feross/magickeyboard.io) 二次创作。
 > 每按一个键，字母就会从屏幕上弹落——这是原版的魔法。这个版本在此之上增加了声音、颜色、节奏与视觉彩蛋。
 
